@@ -28,7 +28,7 @@ would rather read than squint. The plain page is what's in this repository:
   <img src="art/page-pond.png" alt="The plain page at the retention pond, with the goose" width="480">
 </p>
 
-This page gives nothing away. The files in `content/` give away everything.
+This page gives nothing away. The [walkthrough](docs/walkthrough.txt) and the files in `content/` give away everything.
 
 ## Run it
 

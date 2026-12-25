@@ -1,0 +1,338 @@
+===============================================================================
+
+        AN  ERRAND  IN  MEDIAN
+        A Humans & Tax Evasion Adventure
+
+        COMPLETE WALKTHROUGH, 1,040 OUT OF 1,040, IN ONE TUESDAY
+
+        Game version 0.2.1       Guide version 1.0
+        Plays in a browser       Free
+
+===============================================================================
+
+    I made the game, so this guide has an unfair advantage. Everything below
+    gives something away, starting with the title, in which there is an errand.
+
+-------------------------------------------------------------------------------
+ CONTENTS                              (search for the code in brackets)
+-------------------------------------------------------------------------------
+
+    1. What you are doing ............... [WHAT]
+    2. How to type ...................... [TYPE]
+    3. The clock and your Patience ...... [CLOK]
+    4. Map .............................. [MAPS]
+    5. The walkthrough .................. [WALK]
+    6. Where the points are ............. [PNTS]
+    7. The people ....................... [PEOP]
+    8. The Goose ........................ [GOOS]
+    9. How to lose ...................... [LOSE]
+   10. Cheat codes ...................... [CHEA]
+   11. Things worth typing once ......... [ONCE]
+   12. Questions ........................ [QUES]
+   13. Legal ............................ [LEGL]
+
+-------------------------------------------------------------------------------
+ 1. WHAT YOU ARE DOING                                                   [WHAT]
+-------------------------------------------------------------------------------
+
+    You have to mail one form before five o'clock. That is the whole game.
+
+    To mail it you need the form, the envelope it goes in, a stamp, a pen that
+    works, and to know what goes in Box 7. You have the form. You had the
+    envelope a moment ago.
+
+-------------------------------------------------------------------------------
+ 2. HOW TO TYPE                                                          [TYPE]
+-------------------------------------------------------------------------------
+
+    Type what a person would do. LOOK FOR KEYS. ASK DOT FOR PEN. The game
+    knows a lot of ways to say the same thing, so don't worry about the exact
+    words in this guide. You can also tap the suggestions, and the whole game
+    can be finished that way.
+
+    N, S, E, W      walk           I       what you have
+    L               look           Z       wait
+    MAP             the town       SCORE   points and Patience
+    HINT            a free hint, three for each step, and the third is the
+                    answer
+
+-------------------------------------------------------------------------------
+ 3. THE CLOCK AND YOUR PATIENCE                                          [CLOK]
+-------------------------------------------------------------------------------
+
+    It is 1:00. The mail goes at 5:00. Walking anywhere takes ten minutes,
+    because everything in Median is ten minutes away.
+
+    You start with 5.00 Patience, and can't have more. You lose some to pens
+    that don't work, to a refrigerator with nothing new in it, and to waiting.
+    You get some back by sitting on a bench, or by listening to a man talk
+    about a boat. Calling your mother gives you all of it back.
+
+    Below 1.00 you Snap, and nothing works until you type COMPLAIN. That
+    doesn't give any Patience back. It isn't supposed to.
+
+-------------------------------------------------------------------------------
+ 4. MAP                                                                  [MAPS]
+-------------------------------------------------------------------------------
+
+    [Cavern]---[Pond]---[Fourplex]        your kitchen is inside
+        |                    |
+        |               [Town Hall]-[Branch 9]
+        |                    |          |
+     [Dot's]-------------[Square]--[Library]
+
+    North is up. You never have to go to the pond, or to Branch 9.
+
+-------------------------------------------------------------------------------
+ 5. THE WALKTHROUGH                                                      [WALK]
+-------------------------------------------------------------------------------
+
+    Type each line that starts with an arrow. On the right are the time, your
+    Patience and your score after it. This has been checked by a computer,
+    which was not proud of us.
+
+  YOUR KITCHEN
+
+    > LOOK IN FRIDGE                                      1:00  5.00     0
+    > LOOK IN FRIDGE                                      1:00  4.75     0
+    > LOOK IN FRIDGE                                      1:00  4.75   100
+
+    Yes, three times. There is nothing new in there, and then there's the
+    envelope, which you put down when you picked up the mustard.
+
+    > GO OUT                                              1:00  4.75   100
+
+    You can't. You don't have your keys. You do pick up the form, though.
+
+    > LOOK FOR KEYS                                       1:00  4.75   100
+    > GO OUT                                              1:00  4.75   140
+
+    There are eleven pens in the drawer. None of them works. You will want to
+    check, and that's all right.
+
+  OUTSIDE THE FOURPLEX
+
+    > OPEN MAILBOX                                        1:00  4.75   150
+
+    A coupon. You need it to buy stamps at the normal price.
+
+    > SOUTH                                               1:10  4.75   150
+
+  TOWN HALL
+
+    > CALL HIM MR. MAYOR                                  1:10  4.75   170
+
+    You don't have to. Nobody has called him that since the spring.
+
+    > SOUTH                                               1:20  4.75   170
+
+  THE SQUARE
+
+    > SIT ON BENCH                                        1:30  5.00   180
+    > EAST                                                1:40  5.00   180
+
+  THE LIBRARY
+
+    > ASK MISS RUIZ ABOUT BOX 7                           1:40  5.00   280
+
+    Box 7 says, "Enter the amount from Box 7." She knows what to do. She has
+    done it for four hundred people.
+
+    > WEST                                                1:50  5.00   280
+
+  THE SQUARE, AGAIN
+
+    > CALL MOTHER                                         2:10  5.00   430
+
+    This is worth as much as anything in the game. It works from anywhere, but
+    it has to be before you ask for the pen, because Dot will ask how your
+    mother is, and she can tell.
+
+    > WEST                                                2:20  5.00   430
+
+  DOT'S
+
+    > ASK DOT FOR PEN                                     2:25  5.00   580
+    > FILL IN FORM                                        2:30  5.00   680
+    > GIVE PEN TO DOT                                     2:30  5.00   680
+
+    Giving it back is worth nothing. Give it back.
+
+    > NORTH                                               2:40  5.00   680
+
+  BARGAIN CAVERN
+
+    > PICK UP KAYAK                                       2:40  5.00   680
+
+    If you look for stamps, you'll find kayaks. If you look for help, it runs
+    away. But the sign says not to move the kayaks without assistance, so if
+    you move one, assistance comes. Her name is Tamsin.
+
+    > BUY STAMPS                                          2:40  5.00   830
+    > ASK TAMSIN HOW SHE IS                               2:40  5.00   850
+    > SEAL ENVELOPE                                       2:40  5.00   850
+    > STAMP ENVELOPE                                      2:40  5.00   900
+    > SOUTH                                               2:50  5.00   900
+    > EAST                                                3:00  5.00   900
+
+  THE SQUARE, FOR THE LAST TIME
+
+    > MAIL ENVELOPE                                       3:00  5.00  1000
+
+    That isn't the end. You know what you want to do now. Do it.
+
+    > OPEN MAILBOX                                        3:00  5.00  1040
+
+    Then somebody asks you for something, and you can say YES or NO. It isn't
+    worth any points. We hope you'll say yes.
+
+-------------------------------------------------------------------------------
+ 6. WHERE THE POINTS ARE                                                 [PNTS]
+-------------------------------------------------------------------------------
+
+    Finding the envelope ................................. 100
+    Leaving with your keys, phone and wallet .............  40
+    Opening your own mail ................................  10
+    Asking Miss Ruiz about Box 7 ......................... 100
+    Calling your mother .................................. 150
+    Borrowing a pen that works ........................... 150
+    Filling in the form .................................. 100
+    Buying stamps ........................................ 150
+    An envelope that is sealed and stamped ...............  50
+    Mailing it ........................................... 100
+    Checking that it went down ...........................  40
+                                                          ----
+    Enough to win ........................................ 990
+
+    Sitting on the bench .................................  10
+    Calling the mayor the mayor ..........................  20
+    Asking Tamsin how she is .............................  20
+                                                          ----
+    Everything .......................................... 1040
+
+    The last three are never asked for. If you miss them, the game only says
+    that they weren't on the form.
+
+-------------------------------------------------------------------------------
+ 7. THE PEOPLE                                                           [PEOP]
+-------------------------------------------------------------------------------
+
+    DOT, at Dot's
+        Has the pen. Wants to hear about your mother. Order the pie.
+
+    HAL BIXBY, Town Hall
+        He's the mayor. He also sells insurance, and will tell you about it.
+
+    MISS RUIZ, the Library
+        Knows what goes in Box 7. Has pencils. The form says ink.
+
+    TAMSIN, Bargain Cavern
+        Appears if you touch a kayak. Can't sell you stamps without the
+        coupon, which is for the same price.
+
+    WALTER, Branch 9
+        Has a boat. He'll need forty minutes, and it's a good boat. Asking a
+        second time takes twenty more, because there is a trailer.
+
+    THE SNAIL
+        What snail?
+
+-------------------------------------------------------------------------------
+ 8. THE GOOSE                                                            [GOOS]
+-------------------------------------------------------------------------------
+
+    The pond is the quick way from your building to Bargain Cavern, on paper.
+    There are three ways past the Goose:
+
+    LONG WAY        20 minutes, and nothing happens to you
+    SHORT WAY       10 minutes, and it costs you 1.00 Patience
+    APOLOGIZE       10 minutes, and it's free
+
+    No hint in the game mentions the third one. You can't fight the Goose. You
+    can type it. The game brings up the Migratory Bird Treaty Act.
+
+-------------------------------------------------------------------------------
+ 9. HOW TO LOSE                                                          [LOSE]
+-------------------------------------------------------------------------------
+
+    You can't, really. If it gets to five o'clock, or you run out of Patience,
+    it's Tuesday again, and you're back in your kitchen at 1:00 with nothing.
+    The quickest way to see this:
+
+        SLEEP
+        SLEEP
+
+    You lie down for twenty minutes, and it's two hours later. The final score
+    says how many Tuesdays it took.
+
+-------------------------------------------------------------------------------
+10. CHEAT CODES                                                          [CHEA]
+-------------------------------------------------------------------------------
+
+    Type them anywhere.
+
+    EXTENSION           An hour back on the clock, once.
+    SICK DAY            All of your Patience back.
+    INFINITE STAMPS     Stamps, without the coupon or the kayak. No points.
+    INVINCIBLE          Nothing here was going to hurt you.
+    TELEPORT            You'd still have to park.
+
+    You can cheat and still get 1,040. It will be noted on your file.
+
+-------------------------------------------------------------------------------
+11. THINGS WORTH TYPING ONCE                                             [ONCE]
+-------------------------------------------------------------------------------
+
+    At Dot's:            EAT PIE
+                         TALK TO THE OLD MEN
+    In the Library:      SHOUT
+                         TRY PRINTER
+    In the Square:       READ BENCH
+                         CLIMB CANNON
+    At Town Hall:        RING BELL
+                         APPLY FOR PERMIT
+    At Branch 9:         TAKE PEN, four times
+                         TAKE NUMBER
+                         ASK WALTER WHAT THE BOAT IS CALLED
+    In your kitchen:     TRY PENS
+                         CLOSE FRIDGE
+                         TALK TO WALL
+    Anywhere:            CHECK PHONE
+                         SWEAR
+                         LOOK AT SNAIL
+
+-------------------------------------------------------------------------------
+12. QUESTIONS                                                            [QUES]
+-------------------------------------------------------------------------------
+
+    Q. Dot won't give me the pen.
+    A. Call your mother.
+
+    Q. I'm in Bargain Cavern and I can't find anything.
+    A. That's what it's like. PICK UP KAYAK.
+
+    Q. Can I fill in the form on my knee?
+    A. The pen goes through it. You need a table: Dot's, the Library, or your
+       kitchen.
+
+    Q. Is there a secret ending?
+    A. One line at the end is different if you called your mother. But you
+       can't get the pen without it, so nobody has seen the other one unless
+       something has gone wrong.
+
+    Q. What does the snail do?
+    A. It's busy.
+
+-------------------------------------------------------------------------------
+13. LEGAL                                                                [LEGL]
+-------------------------------------------------------------------------------
+
+    Copyright 2026 Sunday Protocol Games. All rights reserved.
+
+    An Errand in Median is free, and is one of the games of the tabletop
+    roleplaying game Humans & Tax Evasion, for mature audiences, 13 and up.
+    https://humansandtaxevasion.com
+
+===============================================================================
+                          You have mailed the form.
+===============================================================================
