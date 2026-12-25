@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="art/banner.jpg" alt="The box of An Errand in Median, a Humans &amp; Tax Evasion adventure. On its cover, somebody in a red coat holds up a glowing envelope before a mailbox the size of a mountain. Beside it is the game." width="960">
+  <img src="art/banner.jpg" alt="A rendering made to look like a photograph: the box of An Errand in Median, a Humans &amp; Tax Evasion adventure, stands on a wooden desk beside an old monitor that is running the game. On its cover, somebody in a red coat holds up a glowing envelope before a mailbox the size of a mountain." width="960">
+  <br><sub>There is no box. The game is real, and it is free.</sub>
 </p>
 
 # An Errand in Median
