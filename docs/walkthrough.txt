@@ -330,7 +330,7 @@
     Copyright 2026 Sunday Protocol Games. All rights reserved.
 
     An Errand in Median is free, and is one of the games of the tabletop
-    roleplaying game Humans & Tax Evasion, for mature audiences, 13 and up.
+    roleplaying game Humans & Tax Evasion, for (im)mature audiences, 13 and up.
     https://humansandtaxevasion.com
 
 ===============================================================================

@@ -10,7 +10,7 @@
 It is Tuesday, and you have to mail one form before five o'clock.
 
 This is a text adventure of ordinary difficulty. You type what a person would do, or tap a suggestion. It takes
-about fifteen minutes, and there is nobody to fight, though there is a goose. For mature audiences, 13 and up.
+about fifteen minutes, and there is nobody to fight, though there is a goose. For (im)mature audiences, 13 and up.
 
 It's set in a town from the tabletop roleplaying game
 [Humans & Tax Evasion](https://humansandtaxevasion.com)™, in which demons play humans.
