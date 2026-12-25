@@ -1,12 +1,25 @@
+<p align="center">
+  <img src="art/banner.jpg" alt="The box of An Errand in Median, a Humans &amp; Tax Evasion adventure. On its cover, somebody in a red coat holds up a glowing envelope before a mailbox the size of a mountain. Beside it is the game." width="960">
+</p>
+
 # An Errand in Median
 
-A text adventure of ordinary difficulty. It is Tuesday, and you have to mail one form before five o'clock.
+**A Humans & Tax Evasion Adventure**
 
-It takes about fifteen minutes, and there is nobody to fight. For mature audiences, 13 and up.
+It is Tuesday, and you have to mail one form before five o'clock.
+
+This is a text adventure of ordinary difficulty. You type what a person would do, or tap a suggestion. It takes
+about fifteen minutes, and there is nobody to fight, though there is a goose. For mature audiences, 13 and up.
 
 It's set in a town from the tabletop roleplaying game
-[Humans & Tax Evasion](https://humansandtaxevasion.com)™, in which demons play humans. This page gives
-nothing away. The files in `content/` give away everything.
+[Humans & Tax Evasion](https://humansandtaxevasion.com)™, in which demons play humans.
+
+<p align="center">
+  <img src="art/kitchen.png" alt="The start of the game: a kitchen, a letter, and a line to type on" width="480">
+  <img src="art/pond.png" alt="The retention pond, and the goose" width="480">
+</p>
+
+This page gives nothing away. The files in `content/` give away everything.
 
 ## Run it
 
@@ -32,6 +45,7 @@ keyboard to the answer, and explains the decisions along the way.
 | `src/median/`        | The town: its map, its clock, and what happens in each place                   |
 | `src/page/`          | The web page around the game                                                   |
 | `content/`           | Every word the game says                                                       |
+| `art/`               | The box, the logos and the screenshots                                         |
 | `examples/lost-hat/` | A complete game in one file                                                    |
 | `test/`              | Plays the game to the end, and tries every verb on every noun in every place   |
 
@@ -51,7 +65,7 @@ The game has no accounts, no server and no trackers. A game in progress is kept 
 nowhere. Every answer was written beforehand, so no AI makes anything up while you play.
 
 Each change is tested and scanned, and the scans run again every week. The
-[OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/Sunday-Protocol-Games/hate-errand) for this
+[OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/Sunday-Protocol-Games/hate-game-errand) for this
 repository is public. To report a problem, see the
 [security policy](https://github.com/Sunday-Protocol-Games/.github/blob/main/SECURITY.md).
 
@@ -60,4 +74,20 @@ repository is public. To report a problem, see the
 The code is under the [Apache License 2.0](LICENSE-APACHE-2.0.txt). The writing, names and characters are not
 licensed, and the font has its own license. [LICENSE.md](LICENSE.md) says which files are which.
 
-AI tools helped to write the code, under a human's direction.
+AI tools helped to make the code and the pictures, under a human's direction.
+
+---
+
+<p align="center">
+  <a href="https://humansandtaxevasion.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/hte-initials-on-dark.svg">
+    <img src="art/hte-initials-on-light.svg" alt="Humans &amp; Tax Evasion" height="90">
+  </picture></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Sunday-Protocol-Games"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/spg-full-light-ink.svg">
+    <img src="art/spg-full-dark-ink.svg" alt="Sunday Protocol Games" height="90">
+  </picture></a>
+</p>
+
+<p align="center"><sub>Sunday Protocol Games™ and Humans &amp; Tax Evasion™ are trademarks of their owner.</sub></p>

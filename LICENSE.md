@@ -1,6 +1,6 @@
 # License scope
 
-Copyright 2026 David Singer
+Copyright 2026 Sunday Protocol Games, the name under which David Singer publishes games
 
 ## Code
 
@@ -9,7 +9,7 @@ build files are licensed under the [Apache License 2.0](LICENSE-APACHE-2.0.txt).
 
 ## Not licensed
 
-Everything in `content/`, and the names, logos, characters, settings, and writing of Humans & Tax Evasion and
+Everything in `content/` and `art/`, and the names, logos, characters, settings, and writing of Humans & Tax Evasion and
 Sunday Protocol Games wherever they appear outside the code, are not licensed. All rights reserved. You may run an
 unmodified copy of this repository to play, test or study the game. To publish your own version, replace them.
 

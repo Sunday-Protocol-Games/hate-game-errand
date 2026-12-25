@@ -1,4 +1,4 @@
-/* Copyright 2026 David Singer */
+/* Copyright 2026 Sunday Protocol Games */
 /* SPDX-License-Identifier: Apache-2.0 */
 
 @font-face {
@@ -286,7 +286,7 @@ aside h2 {
 }
 @media (max-width: 46em) {
   header p {
-    display: none;
+    font-size: 0.95rem;
   }
   header .home {
     margin-left: 0;

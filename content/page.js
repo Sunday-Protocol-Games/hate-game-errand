@@ -1,4 +1,4 @@
-// Copyright 2026 David Singer. All rights reserved: see LICENSE.md.
+// Copyright 2026 Sunday Protocol Games. All rights reserved: see LICENSE.md.
 
 export const page = {
   welcomeBack: 'You were in the middle of something.',

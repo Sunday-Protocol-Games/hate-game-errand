@@ -1,6 +1,6 @@
 {
   "name": "an-errand-in-median",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A text adventure of ordinary difficulty: you have to mail one form.",
   "private": true,
   "license": "SEE LICENSE IN LICENSE.md",

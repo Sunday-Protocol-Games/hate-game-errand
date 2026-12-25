@@ -1,4 +1,4 @@
-// Copyright 2026 David Singer
+// Copyright 2026 Sunday Protocol Games
 // SPDX-License-Identifier: Apache-2.0
 
 /**

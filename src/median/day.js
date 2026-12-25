@@ -1,4 +1,4 @@
-// Copyright 2026 David Singer
+// Copyright 2026 Sunday Protocol Games
 // SPDX-License-Identifier: Apache-2.0
 
 // The two things that run out: the afternoon, and your Patience.
