@@ -1,0 +1,102 @@
+<!doctype html>
+<!-- Copyright 2026 David Singer -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>An Errand in Median: a game of ordinary difficulty</title>
+    <meta
+      name="description"
+      content="A free text adventure from Humans &amp; Tax Evasion. It is Tuesday, and you have to mail one form."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- tools/build.js adds a preload for every module here. -->
+    <script type="module" src="src/page/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="home" data-home href="https://humansandtaxevasion.com/">Humans &amp; Tax Evasion</a>
+      <h1>An Errand in Median</h1>
+      <p>A game of ordinary difficulty</p>
+    </header>
+    <main>
+      <dl class="status" aria-label="How it’s going">
+        <div>
+          <dt>Time</dt>
+          <dd data-time>1:00</dd>
+        </div>
+        <div>
+          <dt>Patience</dt>
+          <dd data-patience>5.00</dd>
+        </div>
+        <div>
+          <dt>Score</dt>
+          <dd><span data-score>0</span> of 1,040</dd>
+        </div>
+      </dl>
+      <div class="table">
+        <div class="report">
+          <div class="log" data-log role="log" aria-label="What happens" tabindex="0"></div>
+          <noscript
+            ><p class="log">
+              This game needs JavaScript, which is off in your browser. The rest of the site works
+              without it.
+            </p></noscript
+          >
+          <form data-form autocomplete="off">
+            <label for="line">What do you do?</label>
+            <div class="line">
+              <span aria-hidden="true">&gt;</span
+              ><input
+                id="line"
+                type="text"
+                maxlength="120"
+                autocapitalize="none"
+                spellcheck="false"
+                enterkeyhint="go"
+                disabled
+              /><button disabled data-submit>Do it</button>
+            </div>
+          </form>
+          <div class="tries" role="group" aria-label="Things to try" data-suggestions></div>
+        </div>
+        <aside>
+          <h2>The town</h2>
+          <pre data-map role="img"></pre>
+          <p>You are where the stars are. Everything is ten minutes away.</p>
+          <p>
+            Type what a person would do, or tap a suggestion. <b>HELP</b> and <b>HINT</b> both work.
+          </p>
+          <p><button type="button" data-restart>Start over</button></p>
+        </aside>
+      </div>
+      <section class="end" data-end hidden aria-labelledby="done">
+        <div class="certificate">
+          <h2 id="done">The Infernal Commission</h2>
+          <p>certifies that</p>
+          <p class="who" data-who>________________</p>
+          <p>did, on a Tuesday,</p>
+          <p class="did">Mail a Form.</p>
+          <p class="small">This certificate is not valid until it has been mailed.</p>
+        </div>
+        <div class="after">
+          <label for="who">Your name, for the certificate. It stays on your computer.</label>
+          <div class="line">
+            <input id="who" type="text" maxlength="60" autocomplete="off" /><button
+              type="button"
+              data-print
+            >
+              Print it
+            </button>
+          </div>
+          <p>
+            <i>An Errand in Median</i> is free. It’s set in the town from chapter 27 of
+            <b>Humans &amp; Tax Evasion</b>, a real tabletop roleplaying game in which demons play
+            humans. <a data-book href="https://humansandtaxevasion.com/book/">See the book</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+# License scope
+
+Copyright 2026 David Singer
+
+## Code
+
+The software in `src/`, `tools/`, `test/` and `examples/`, the guide in `docs/`, `index.html`, `style.css`, and the
+build files are licensed under the [Apache License 2.0](LICENSE-APACHE-2.0.txt).
+
+## Not licensed
+
+Everything in `content/`, and the names, logos, characters, settings, and writing of Humans & Tax Evasion and
+Sunday Protocol Games wherever they appear outside the code, are not licensed. All rights reserved. You may run an
+unmodified copy of this repository to play, test or study the game. To publish your own version, replace them.
+
+## Third-party material
+
+The font in `fonts/`, Courier Prime, is under the [SIL Open Font License](fonts/OFL-courierprime.txt).
