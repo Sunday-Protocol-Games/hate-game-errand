@@ -15,8 +15,16 @@ It's set in a town from the tabletop roleplaying game
 [Humans & Tax Evasion](https://humansandtaxevasion.com)™, in which demons play humans.
 
 <p align="center">
-  <img src="art/kitchen.png" alt="The start of the game: a kitchen, a letter, and a line to type on" width="480">
-  <img src="art/pond.png" alt="The retention pond, and the goose" width="480">
+  <img src="art/tube-kitchen.jpg" alt="The start of the game in amber letters on a curved glass screen: a kitchen, a letter, and a fridge with half an onion in it" width="480">
+  <img src="art/tube-pond.jpg" alt="The retention pond on the same screen. You say okay four times to the goose, which does not agree" width="480">
+</p>
+
+That is the machine in the arcade on our site. The same game also runs as a plain page of text, with a map, for anyone who
+would rather read than squint. The plain page is what's in this repository:
+
+<p align="center">
+  <img src="art/page-kitchen.png" alt="The plain page: the story on paper, a line to type on, suggestions to tap, and a map of the town" width="480">
+  <img src="art/page-pond.png" alt="The plain page at the retention pond, with the goose" width="480">
 </p>
 
 This page gives nothing away. The files in `content/` give away everything.
