@@ -12,6 +12,7 @@
     />
     <link rel="stylesheet" href="../style.css" />
     <link rel="stylesheet" href="remaster.css" />
+    <link rel="stylesheet" href="console.css" data-console />
     <!-- tools/build.js adds a preload for every module here. -->
     <script type="module" src="../src/remaster/page.js"></script>
   </head>
@@ -22,13 +23,21 @@
       <p>A Humans &amp; Tax Evasion Adventure, again</p>
     </header>
     <section class="install" data-install hidden aria-labelledby="installing">
+      <p>ATDT MEDIAN<br />CONNECT 2400</p>
       <h2 id="installing">Day-One Patch</h2>
       <p role="status" data-installing>Installing 40 GB of the same words…</p>
       <div class="bar" aria-hidden="true"><div></div></div>
       <p><button type="button" data-play>Skip</button></p>
       <p class="small">Nothing was downloaded. Any key skips this, and it only happens once.</p>
     </section>
+    <noscript
+      ><p class="install">
+        This game needs JavaScript, which is off in your browser. The rest of the site works without
+        it.
+      </p></noscript
+    >
     <main data-main hidden>
+      <p class="node">Node 1 of 1. 2400 bps. Your SysOp is Trent, who wasn’t there.</p>
       <dl class="status" aria-label="How it’s going">
         <div>
           <dt>Time</dt>
@@ -45,13 +54,13 @@
       </dl>
       <div class="table">
         <div class="report">
-          <div class="log" data-log role="log" aria-label="What happens" tabindex="0"></div>
-          <noscript
-            ><p class="log">
-              This game needs JavaScript, which is off in your browser. The rest of the site works
-              without it.
-            </p></noscript
-          >
+          <div
+            class="log improved"
+            data-log
+            role="log"
+            aria-label="What happens"
+            tabindex="0"
+          ></div>
           <form data-form autocomplete="off">
             <label for="line">What do you do?</label>
             <div class="line">
@@ -71,6 +80,14 @@
         </div>
         <aside>
           <h2>What’s improved</h2>
+          <div class="improvement">
+            <label for="scheme">Remastered Darkness</label>
+            <select id="scheme">
+              <option value="black">Dark: True Black, now 100% black</option>
+              <option value="amber">Dark: Amber, for the eyes</option>
+              <option value="beige">Light: the Director’s Beige</option>
+            </select>
+          </div>
           <div class="improvement">
             <label for="words">The words, in HD</label>
             <input id="words" type="range" min="0" max="3" step="1" value="3" />
@@ -93,8 +110,8 @@
           </p>
           <h2>See the difference</h2>
           <div class="compare" data-compare>
-            <p data-original></p>
-            <p data-remastered aria-hidden="true"></p>
+            <div data-original><p></p></div>
+            <div class="improved" data-remastered aria-hidden="true"><p></p></div>
           </div>
           <div class="improvement">
             <label for="split">Original on the left, remaster on the right</label>
@@ -113,6 +130,7 @@
           </p>
           <p class="small">
             Contains 100% of the original words, except the ones about the snail, which was a bug.
+            Now in 16 colors. The original had more.
           </p>
         </aside>
       </div>

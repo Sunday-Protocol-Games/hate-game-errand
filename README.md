@@ -34,12 +34,12 @@ would rather read than squint. The plain page is what's in this repository:
 ## The HD Remaster
 
 It's a text adventure, so there was nothing to remaster, and it has been remastered. _An Errand in Median: HD Remaster_ is
-the same game, with sharper words, Period-Accurate Blur, four decimals of Patience, and a commentary by a developer who
+the same game on a black screen, as if you had called it up with a modem (or in amber, or in the Director's Beige), with sharper words, Period-Accurate Blur, four decimals of Patience, and a commentary by a developer who
 wasn't there. It's free too, and it's in [`hd/`](hd/index.html).
 
 <p align="center">
   <img src="art/cover-hd.jpg" alt="The cover of An Errand in Median, exactly as it was, with a gold band across it that says HD Remaster" width="300">
-  <img src="art/page-hd.png" alt="The remaster's page: the story on paper, sliders for the words and the blur, and a comparison of two identical paragraphs" width="560">
+  <img src="art/page-hd.png" alt="The remaster's page: gray, green and yellow letters on a black console, sliders for the words and the blur, and a comparison of two identical paragraphs" width="560">
 </p>
 
 It uses the original's words, rules and page. A [test](test/remaster.test.js) plays both, and fails if anything differs but the
@@ -106,7 +106,7 @@ repository is public. To report a problem, see the
 ## License
 
 The code is under the [Apache License 2.0](LICENSE-APACHE-2.0.txt). The writing, names and characters are not
-licensed, and the font has its own license. [LICENSE.md](LICENSE.md) says which files are which.
+licensed, and the fonts have their own license. [LICENSE.md](LICENSE.md) says which files are which.
 
 AI tools helped to make the code and the pictures, under a human's direction.
 

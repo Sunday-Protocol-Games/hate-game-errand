@@ -1,0 +1,231 @@
+/* Copyright 2027 Sunday Protocol Games */
+/* SPDX-License-Identifier: Apache-2.0 */
+
+/* The black and amber schemes: a text console, from the days when a game was something that you called up
+   with a modem. src/remaster/page.js switches this file off for the beige scheme, which is the original's
+   look. The black scheme uses only the sixteen colors that such a screen had. */
+
+@font-face {
+  font-family: VT323;
+  font-display: swap;
+  src: url(../fonts/VT323.woff2) format('woff2');
+}
+:root {
+  --black: #000;
+  --blue: #00a;
+  --gray: #aaa;
+  --green: #5f5;
+  --cyan: #5ff;
+  --yellow: #ff5;
+  --white: #fff;
+
+  /* The names that style.css and remaster.css use. */
+  --gold: var(--green);
+  --desk: var(--black);
+  --paper: var(--black);
+  --ink: var(--gray);
+  --soft: var(--gray);
+  --blood: var(--cyan);
+  --on: var(--gray);
+  --act: var(--yellow);
+  color-scheme: dark;
+}
+/* One color, in two strengths. */
+[data-scheme='amber'] {
+  --blue: #3a2200;
+  --gray: #e09a20;
+  --green: #ffc04d;
+  --cyan: #ffc04d;
+  --yellow: #ffd98a;
+  --white: #ffe9bd;
+}
+body {
+  font:
+    1.4rem/1.25 VT323,
+    'Courier New',
+    monospace;
+}
+/* The typeface has one weight, and a made-up bold would only smear it. Bright was the bold of the time. */
+* {
+  font-synthesis: none;
+}
+h1,
+h2,
+b,
+.status dd,
+.improvement output,
+.log .place {
+  color: var(--white);
+  font-weight: 400;
+}
+h2 {
+  color: var(--yellow);
+}
+aside h2 {
+  font-size: 1.2em;
+}
+h2::before {
+  content: '== ';
+  content: '== ' / '';
+}
+a {
+  color: var(--cyan);
+}
+header p,
+header .home,
+.small,
+.status {
+  font-size: 1em;
+}
+.band {
+  background: var(--gray);
+  color: var(--black);
+  padding: 0 0.4em;
+  text-transform: uppercase;
+}
+.node,
+.status {
+  background: var(--blue);
+  color: var(--white);
+  padding: 0.15rem 0.8rem;
+}
+.node {
+  margin-bottom: -0.6rem;
+}
+.status {
+  border: 0;
+}
+.status dd {
+  color: var(--yellow);
+}
+
+.report {
+  border: 6px double var(--gray);
+  border-radius: 0;
+  box-shadow: none;
+}
+.report :focus-visible {
+  outline-color: var(--yellow);
+}
+.log .you {
+  color: var(--green);
+  font-weight: 400;
+}
+.log .note {
+  color: var(--yellow);
+  font-weight: 400;
+}
+.log .commentary {
+  border-left: 4px double var(--cyan);
+  padding-left: 0.8rem;
+  color: var(--cyan);
+}
+pre,
+.log pre {
+  font-family: VT323, 'Courier New', monospace;
+  font-size: clamp(0.8rem, 4.4vw, 1.4rem);
+  line-height: 1;
+  color: var(--green);
+}
+form {
+  border-top: 1px solid var(--gray);
+}
+form label {
+  font-weight: 400;
+}
+.line span {
+  color: var(--green);
+  font-weight: 400;
+}
+.line input {
+  background: var(--black);
+  color: var(--green);
+  border: 1px solid var(--gray);
+  border-radius: 0;
+  font-size: 1.4rem;
+  caret-color: var(--green);
+  caret-shape: block;
+}
+
+/* Buttons are in reverse, as the chosen line of a menu was. */
+.line button,
+.after .line button,
+aside button,
+.install button {
+  min-height: 2.75rem;
+  border: 0;
+  border-radius: 0;
+  background: var(--gray);
+  color: var(--black);
+  font-weight: 400;
+  padding: 0.2rem 1rem;
+}
+.line button:hover,
+aside button:hover,
+.install button:hover {
+  background: var(--white);
+}
+aside button[aria-pressed='true'] {
+  background: var(--yellow);
+}
+.tries {
+  gap: 0.2rem 0.6rem;
+}
+.tries button {
+  min-height: 2.2rem;
+  border: 0;
+  border-radius: 0;
+  color: var(--cyan);
+  padding: 0 0.2rem;
+}
+.tries button::before {
+  content: '[ ';
+  content: '[ ' / '';
+}
+.tries button::after {
+  content: ' ]';
+  content: ' ]' / '';
+}
+.tries button:hover {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.bar {
+  border: 1px solid var(--gray);
+  height: 1.8rem;
+  padding: 3px;
+}
+/* In blocks, as there was nothing smaller than a letter to draw with. */
+.bar div {
+  height: 100%;
+  background: repeating-linear-gradient(90deg, var(--green) 0 0.6rem, var(--black) 0.6rem 0.75rem);
+  animation: install 5s steps(40) both;
+}
+.compare {
+  border: 1px solid var(--gray);
+}
+.compare::after {
+  background: var(--yellow);
+}
+
+.certificate {
+  border: 6px double var(--yellow);
+}
+.certificate h2::before {
+  content: none;
+}
+.who,
+.did {
+  color: var(--white);
+  font-weight: 400;
+}
+/* A printer has paper, and nobody wants to pay for that much black. */
+@media print {
+  .certificate,
+  .certificate * {
+    background: #fff;
+    color: #000;
+    border-color: #000;
+  }
+}

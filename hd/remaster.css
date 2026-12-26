@@ -1,7 +1,7 @@
 /* Copyright 2027 Sunday Protocol Games */
 /* SPDX-License-Identifier: Apache-2.0 */
 
-/* The improvements. Everything else on the page is the original's style.css. */
+/* The improvements. console.css is the black screen, and the rest is the original's style.css. */
 
 :root {
   --gold: #f2c14e;
@@ -38,46 +38,43 @@
 .bar div {
   height: 100%;
   background: var(--gold);
-  transform-origin: left;
-  animation: install 5s linear both;
+  animation: install 5s steps(40) both;
 }
 /* It gets to 99% quickly, as they do. */
 @keyframes install {
   0% {
-    transform: scaleX(0);
+    clip-path: inset(0 100% 0 0);
   }
-  40% {
-    transform: scaleX(0.99);
-  }
+  40%,
   95% {
-    transform: scaleX(0.99);
+    clip-path: inset(0 1% 0 0);
   }
   100% {
-    transform: scaleX(1);
+    clip-path: inset(0);
   }
 }
 
 /* "As Intended" is six hundredths larger than "Original". */
-.log[data-words='1'] {
+.improved[data-words='1'] {
   font-size: 1.02em;
 }
-.log[data-words='2'] {
+.improved[data-words='2'] {
   font-size: 1.04em;
 }
-.log[data-words='3'] {
+.improved[data-words='3'] {
   font-size: 1.06em;
 }
-.log[data-blur='1'] > * {
+.improved[data-blur='1'] > * {
   filter: blur(0.4px);
 }
-.log[data-blur='2'] > * {
+.improved[data-blur='2'] > * {
   filter: blur(0.9px);
 }
-.log[data-blur='3'] > * {
+.improved[data-blur='3'] > * {
   filter: blur(1.6px);
 }
 /* Out of sight, and still there for a screen reader. */
-.log[data-photo] > * {
+.improved[data-photo] > * {
   opacity: 0;
 }
 .log .commentary {
@@ -106,6 +103,16 @@
 .improvement output {
   font-weight: 700;
 }
+.improvement select {
+  grid-column: 1 / -1;
+  min-height: 2.75rem;
+  border: 1px solid currentcolor;
+  border-radius: 0;
+  background: var(--desk);
+  color: var(--on);
+  font: inherit;
+  padding: 0.2rem 0.6rem;
+}
 .check input {
   width: 1.3rem;
   height: 1.3rem;
@@ -117,32 +124,44 @@
   flex-wrap: wrap;
   gap: 0.6rem;
 }
+/* Both halves are whole, one on the other, and each is cut off at the line. The left one always looks as
+   the original does, whatever the scheme. The right one has every improvement that is turned on. */
 .compare {
   --split: 50%;
+  display: grid;
   position: relative;
+}
+.compare > div {
+  grid-area: 1 / 1;
+  min-width: 0;
+  padding: 1rem;
   background: var(--paper);
   color: var(--ink);
-  padding: 1rem;
 }
 .compare [data-original] {
+  background: #f7eee6;
+  color: #241512;
+  font:
+    1.0625rem/1.55 'Courier Prime',
+    'Courier New',
+    monospace;
   clip-path: inset(0 calc(100% - var(--split)) 0 0);
 }
 .compare [data-remastered] {
-  position: absolute;
-  inset: 1rem;
   clip-path: inset(0 0 0 var(--split));
 }
 .compare::after {
   content: '';
   position: absolute;
   inset-block: 0;
-  left: calc(1rem + (100% - 2rem) * var(--at, 0.5));
+  left: var(--split);
   width: 3px;
   margin-left: -1px;
   background: var(--blood);
 }
 @media print {
-  .install {
+  .install,
+  .node {
     display: none;
   }
 }

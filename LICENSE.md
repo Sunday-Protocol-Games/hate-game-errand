@@ -15,4 +15,4 @@ unmodified copy of this repository to play, test or study the game. To publish y
 
 ## Third-party material
 
-The font in `fonts/`, Courier Prime, is under the [SIL Open Font License](fonts/OFL-courierprime.txt).
+The fonts in `fonts/`, [Courier Prime](fonts/OFL-courierprime.txt) and [VT323](fonts/OFL-vt323.txt), are under the SIL Open Font License.

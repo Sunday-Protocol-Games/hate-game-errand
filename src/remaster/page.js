@@ -13,29 +13,35 @@ const INSTALL_TIME = 5000; // milliseconds, as long as the bar in remaster.css
 
 const find = (selector) => document.querySelector(selector);
 const log = find('[data-log]');
+/** Whatever shows the improvements: the story, and the remaster's half of the comparison. */
+const improved = document.querySelectorAll('.improved');
 
 const saved = load(KEY);
 const game = new RemasteredGame(saved?.state);
 /** The remarks that Trent has made already. */
 const heard = saved?.heard ?? [];
-const settings = { words: 3, blur: 0, commentary: true, ...saved?.settings };
+const settings = { scheme: 'black', words: 3, blur: 0, commentary: true, ...saved?.settings };
 
 const keep = () => save(KEY, game.state, { heard, settings });
 
 function applySettings() {
+  document.documentElement.dataset.scheme = settings.scheme;
+  // The beige scheme is the original's own look, which is what's left without this file.
+  find('[data-console]').disabled = settings.scheme === 'beige';
+  find('#scheme').value = settings.scheme;
   for (const name of ['words', 'blur']) {
     const input = find(`#${name}`);
     const label = labels[name][settings[name]];
     input.value = settings[name];
     input.setAttribute('aria-valuetext', label);
     find(`output[data-${name}]`).textContent = label;
-    log.dataset[name] = settings[name];
+    for (const element of improved) element.dataset[name] = settings[name];
   }
   find('[data-commentary]').checked = settings.commentary;
 }
 
 function setPhotoMode(isOn) {
-  log.toggleAttribute('data-photo', isOn);
+  for (const element of improved) element.toggleAttribute('data-photo', isOn);
   find('[data-photo][aria-pressed]').setAttribute('aria-pressed', isOn);
   find('[data-photo][aria-pressed]').textContent = isOn ? labels.photoOn : labels.photoOff;
 }
@@ -48,6 +54,11 @@ function setUpImprovements() {
       keep();
     });
   }
+  find('#scheme').addEventListener('change', (event) => {
+    settings.scheme = event.target.value;
+    applySettings();
+    keep();
+  });
   find('[data-commentary]').addEventListener('change', (event) => {
     settings.commentary = event.target.checked;
     // Whoever turns it on again wants to hear it again. We checked, and nobody has.
@@ -58,17 +69,16 @@ function setUpImprovements() {
     setPhotoMode(!log.hasAttribute('data-photo'));
   });
   find('[data-reset]').addEventListener('click', () => {
-    Object.assign(settings, { words: 0, blur: 0, commentary: false });
+    Object.assign(settings, { scheme: 'beige', words: 0, blur: 0, commentary: false });
     applySettings();
     setPhotoMode(false);
     keep();
   });
 
-  find('[data-original]').textContent = compared;
-  find('[data-remastered]').textContent = compared;
+  find('[data-original] p').textContent = compared;
+  find('[data-remastered] p').textContent = compared;
   find('#split').addEventListener('input', (event) => {
     find('[data-compare]').style.setProperty('--split', `${event.target.value}%`);
-    find('[data-compare]').style.setProperty('--at', event.target.value / 100);
   });
   applySettings();
 }
