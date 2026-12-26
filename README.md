@@ -28,6 +28,10 @@ would rather read than squint. The plain page is what's in this repository:
   <img src="art/page-pond.png" alt="The plain page at the retention pond, with the goose" width="480">
 </p>
 
+There's a [manual](manual/an-errand-in-median-manual.pdf), as there used to be one in the box, with a
+[booklet](manual/an-errand-in-median-manual-booklet.pdf) to print, fold and staple. Most of its pictures have nothing to
+do with the game. What it says about playing is right.
+
 This page gives nothing away. The [walkthrough](docs/walkthrough.txt) and the files in `content/` give away everything.
 
 ## Run it
@@ -55,6 +59,7 @@ keyboard to the answer, and explains the decisions along the way.
 | `src/page/`          | The web page around the game                                                   |
 | `content/`           | Every word the game says                                                       |
 | `art/`               | The box, the logos and the screenshots                                         |
+| `manual/`            | The printed manual, to read or to fold                                         |
 | `examples/lost-hat/` | A complete game in one file                                                    |
 | `test/`              | Plays the game to the end, and tries every verb on every noun in every place   |
 
