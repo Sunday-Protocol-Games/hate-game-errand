@@ -38,7 +38,7 @@ the same game on a black screen, as if you had called it up with a modem (or in 
 wasn't there. It's free too, and it's in [`hd/`](hd/index.html).
 
 <p align="center">
-  <img src="art/cover-hd.jpg" alt="The cover of An Errand in Median, exactly as it was, with a gold band across it that says HD Remaster" width="300">
+  <img src="art/cover-hd.jpg" alt="The cover of An Errand in Median, in which the same scene is nearly a photograph, with a gold frame and a gold band across it that says HD Remaster" width="300">
   <img src="art/page-hd.png" alt="The remaster's page: gray, green and yellow letters on a black console, sliders for the words and the blur, and a comparison of two identical paragraphs" width="560">
 </p>
 
