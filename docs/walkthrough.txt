@@ -5,7 +5,7 @@
 
         COMPLETE WALKTHROUGH, 1,040 OUT OF 1,040, IN ONE TUESDAY
 
-        Game version 0.4.1       Guide version 1.3
+        Game version 0.4.2       Guide version 1.3
         Plays in a browser       Free
 
 ===============================================================================

@@ -114,8 +114,8 @@
   padding: 0.2rem 0.6rem;
 }
 .check input {
-  width: 1.3rem;
-  height: 1.3rem;
+  width: 1.75rem; /* WCAG 2.2 asks for 24 pixels, and this is 28 */
+  height: 1.75rem;
   vertical-align: middle;
   accent-color: var(--gold);
 }
