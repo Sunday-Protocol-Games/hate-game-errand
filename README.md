@@ -10,7 +10,10 @@
 It is Tuesday, and you have to mail one form before five o'clock.
 
 This is a text adventure of ordinary difficulty. You type what a person would do, or tap a suggestion. It takes
-about fifteen minutes, and there is nobody to fight, though there is a goose. For (im)mature audiences, 13 and up.
+about fifteen minutes, and there is nobody to fight, though there is a goose.
+
+For mature audiences, 18 and up.\*<br>
+<sub>\*There is nothing in here that would harm a 13-year-old. They just have not suffered enough to enjoy it.</sub>
 
 It's set in a town from the tabletop roleplaying game
 [Humans & Tax Evasion](https://humansandtaxevasion.com)™, in which demons play humans.
@@ -40,7 +43,7 @@ You need [Node.js](https://nodejs.org) 22 or later. There is nothing to install.
 
 ```shell
 npm run dev      # in a browser, at http://localhost:4340/
-npm run play     # in the terminal
+npm run play     # in the terminal, where the machine starts up first
 npm run example  # a much smaller game, on the same engine
 npm test
 npm run build    # writes dist/, which any web server can serve

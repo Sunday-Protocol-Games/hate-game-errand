@@ -8,12 +8,33 @@
 
 import { resolve } from 'node:path';
 import { createInterface } from 'node:readline/promises';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { pathToFileURL } from 'node:url';
 import { Game } from '../src/engine/game.js';
 import { median } from '../src/median/index.js';
+import { startupLines } from '../src/median/startup.js';
 
 const path = process.argv[2];
 const world = path ? (await import(pathToFileURL(resolve(path)))).default : median;
+
+/** Shows the machine starting up. Any key shows the rest of it at once. */
+async function startUp() {
+  const { stdin, stdout } = process;
+  const hurry = new AbortController();
+  const onKey = (key) => {
+    if (key[0] === 3) process.exit(); // Ctrl+C, which nobody else hears while the keys are ours
+    hurry.abort();
+  };
+  stdin.setRawMode(true).on('data', onKey);
+  for (const { text, wait } of startupLines()) {
+    await sleep(wait, null, { signal: hurry.signal }).catch(() => {});
+    stdout.write(`${text}\n`);
+  }
+  stdin.off('data', onKey).setRawMode(false).pause();
+}
+
+// Only for a person at a terminal. A script that sends lines to the game doesn't want to wait.
+if (!path && process.stdin.isTTY && process.stdout.isTTY) await startUp();
 
 const game = new Game(world);
 const print = (output) => output.forEach(({ text }) => console.log(`\n${text}`));

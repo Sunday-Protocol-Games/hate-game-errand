@@ -78,6 +78,9 @@ that list to whoever asked. The caller can be:
 - the terminal, [`tools/play.js`](../tools/play.js)
 - a test
 
+The terminal also shows a machine starting up, before the opening. [`startup.js`](../src/median/startup.js) only says what
+to show and how long to wait, for the same reason: a glass, a terminal and a test can each do it their own way.
+
 This is the most useful idea in the repository. The rules don't know about the screen, so the whole game can be
 played thousands of times in a second, without a browser.
 

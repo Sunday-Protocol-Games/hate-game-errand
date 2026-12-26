@@ -5,7 +5,7 @@
 
         COMPLETE WALKTHROUGH, 1,040 OUT OF 1,040, IN ONE TUESDAY
 
-        Game version 0.2.1       Guide version 1.0
+        Game version 0.3.0       Guide version 1.1
         Plays in a browser       Free
 
 ===============================================================================
@@ -320,6 +320,10 @@
        can't get the pen without it, so nobody has seen the other one unless
        something has gone wrong.
 
+    Q. The machine says things before the game starts. Do they matter?
+    A. In a terminal it does, and any key skips them. Nearly all of them are
+       hints. FRIDGE.SYS is telling you how many times.
+
     Q. What does the snail do?
     A. It's busy.
 
@@ -330,8 +334,11 @@
     Copyright 2026 Sunday Protocol Games. All rights reserved.
 
     An Errand in Median is free, and is one of the games of the tabletop
-    roleplaying game Humans & Tax Evasion, for (im)mature audiences, 13 and up.
-    https://humansandtaxevasion.com
+    roleplaying game Humans & Tax Evasion. https://humansandtaxevasion.com
+
+    For mature audiences, 18 and up.*
+    *There is nothing in here that would harm a 13-year-old. They just have
+    not suffered enough to enjoy it.
 
 ===============================================================================
                           You have mailed the form.
