@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games
+// Copyright 2027 Sunday Protocol Games
 // SPDX-License-Identifier: Apache-2.0
 
 // Copies the game into dist/, ready to be served from any folder. Nothing is compiled or bundled.
@@ -16,20 +16,35 @@ const MARKER = '<!-- tools/build.js adds a preload for every module here. -->';
 
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist);
-for (const name of ['index.html', 'style.css', 'src', 'content', 'fonts']) {
+for (const name of ['index.html', 'style.css', 'src', 'content', 'fonts', 'hd']) {
   cpSync(join(root, name), join(dist, name), { recursive: true });
 }
 
-const preloads = ['src', 'content']
+const modules = ['src', 'content']
   .flatMap((folder) =>
     readdirSync(join(dist, folder), { recursive: true }).map((file) => `${folder}/${file}`),
   )
   .filter((file) => file.endsWith('.js'))
-  .sort()
-  .map((file) => `<link rel="modulepreload" href="${file}">`);
+  .sort();
+const isRemaster = (file) => file.includes('remaster');
 
-const page = readFileSync(join(dist, 'index.html'), 'utf8');
-if (!page.includes(MARKER)) throw new Error(`index.html has lost its marker: ${MARKER}`);
-writeFileSync(join(dist, 'index.html'), page.replace(MARKER, preloads.join('\n')));
+/** Each page only asks for what it uses. `up` is the way from its folder to dist/. */
+function addPreloads(name, up, files) {
+  const page = readFileSync(join(dist, name), 'utf8');
+  if (!page.includes(MARKER)) throw new Error(`${name} has lost its marker: ${MARKER}`);
+  const links = files.map((file) => `<link rel="modulepreload" href="${up}${file}">`);
+  writeFileSync(join(dist, name), page.replace(MARKER, links.join('\n')));
+}
 
-console.log(`dist/ is ready: ${preloads.length} modules`);
+addPreloads(
+  'index.html',
+  '',
+  modules.filter((file) => !isRemaster(file)),
+);
+addPreloads(
+  'hd/index.html',
+  '../',
+  modules.filter((file) => file !== 'src/page/main.js'),
+);
+
+console.log(`dist/ is ready: ${modules.length} modules`);

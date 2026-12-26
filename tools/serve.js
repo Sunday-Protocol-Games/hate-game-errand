@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games
+// Copyright 2027 Sunday Protocol Games
 // SPDX-License-Identifier: Apache-2.0
 
 // Serves the game on this computer only: node tools/serve.js [port]
@@ -22,7 +22,7 @@ const CONTENT_TYPES = {
 };
 
 /** Only what the game is made of. The rest of the folder is nobody's business. */
-const SERVED = /^\/(index\.html|style\.css|(src|content|fonts)\/.+)$/;
+const SERVED = /^\/(index\.html|style\.css|(src|content|fonts|hd)\/.+)$/;
 
 // As strict as the live site's policy, so that anything it would block breaks here first.
 const SECURITY_POLICY = [

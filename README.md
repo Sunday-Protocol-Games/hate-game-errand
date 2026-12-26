@@ -31,6 +31,22 @@ would rather read than squint. The plain page is what's in this repository:
   <img src="art/page-pond.png" alt="The plain page at the retention pond, with the goose" width="480">
 </p>
 
+## The HD Remaster
+
+It's a text adventure, so there was nothing to remaster, and it has been remastered. _An Errand in Median: HD Remaster_ is
+the same game, with sharper words, Period-Accurate Blur, four decimals of Patience, and a commentary by a developer who
+wasn't there. It's free too, and it's in [`hd/`](hd/index.html).
+
+<p align="center">
+  <img src="art/cover-hd.jpg" alt="The cover of An Errand in Median, exactly as it was, with a gold band across it that says HD Remaster" width="300">
+  <img src="art/page-hd.png" alt="The remaster's page: the story on paper, sliders for the words and the blur, and a comparison of two identical paragraphs" width="560">
+</p>
+
+It uses the original's words, rules and page. A [test](test/remaster.test.js) plays both, and fails if anything differs but the
+snail, which was a bug.
+
+## The manual
+
 There's a [manual](manual/an-errand-in-median-manual.pdf), as there used to be one in the box, with a
 [booklet](manual/an-errand-in-median-manual-booklet.pdf) to print, fold and staple. Most of its pictures have nothing to
 do with the game. What it says about playing is right.
@@ -42,7 +58,7 @@ This page gives nothing away. The [walkthrough](docs/walkthrough.txt) and the fi
 You need [Node.js](https://nodejs.org) 22 or later. There is nothing to install.
 
 ```shell
-npm run dev      # in a browser, at http://localhost:4340/
+npm run dev      # in a browser, at http://localhost:4340/ and http://localhost:4340/hd/
 npm run play     # in the terminal, where the machine starts up first
 npm run example  # a much smaller game, on the same engine
 npm test
@@ -55,16 +71,17 @@ The code is meant to be read, and it's small enough to finish. It's plain JavaSc
 packages and no build step to see past. [How it works](docs/how-it-works.md) follows one command from the
 keyboard to the answer, and explains the decisions along the way.
 
-| Folder               | What's in it                                                                   |
-| -------------------- | ------------------------------------------------------------------------------ |
-| `src/engine/`        | Understands a line and finds the rule for it. It knows nothing about this game |
-| `src/median/`        | The town: its map, its clock, and what happens in each place                   |
-| `src/page/`          | The web page around the game                                                   |
-| `content/`           | Every word the game says                                                       |
-| `art/`               | The box, the logos and the screenshots                                         |
-| `manual/`            | The printed manual, to read or to fold                                         |
-| `examples/lost-hat/` | A complete game in one file                                                    |
-| `test/`              | Plays the game to the end, and tries every verb on every noun in every place   |
+| Folder                 | What's in it                                                                   |
+| ---------------------- | ------------------------------------------------------------------------------ |
+| `src/engine/`          | Understands a line and finds the rule for it. It knows nothing about this game |
+| `src/median/`          | The town: its map, its clock, and what happens in each place                   |
+| `src/page/`            | The web page around the game                                                   |
+| `src/remaster/`, `hd/` | The HD Remaster: what it changes, and its page                                 |
+| `content/`             | Every word the game says                                                       |
+| `art/`                 | The box, the logos and the screenshots                                         |
+| `manual/`              | The printed manual, to read or to fold                                         |
+| `examples/lost-hat/`   | A complete game in one file                                                    |
+| `test/`                | Plays the game to the end, and tries every verb on every noun in every place   |
 
 ## Make your own
 

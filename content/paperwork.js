@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games. All rights reserved: see LICENSE.md.
+// Copyright 2027 Sunday Protocol Games. All rights reserved: see LICENSE.md.
 
 export default {
   form: 'It’s Form RL-2, “Confirmation That You Have Received Our Letters.” It’s to be completed in ink. Boxes 1 to 6 are your name, in six ways. Box 7 says, “Enter the amount from Box 7.”',

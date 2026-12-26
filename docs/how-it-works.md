@@ -74,7 +74,7 @@ Patience shows as `4.75` and is stored as `475`. Money is usually handled the sa
 A rule never touches the screen. It calls `game.say(…)`, which adds to a list, and `game.send(line)` returns
 that list to whoever asked. The caller can be:
 
-- the web page, [`src/page/main.js`](../src/page/main.js)
+- the web page, [`src/page/play.js`](../src/page/play.js)
 - the terminal, [`tools/play.js`](../tools/play.js)
 - a test
 
@@ -84,6 +84,10 @@ to show and how long to wait, for the same reason: a glass, a terminal and a tes
 This is the most useful idea in the repository. The rules don't know about the screen, so the whole game can be
 played thousands of times in a second, without a browser.
 
+The [HD Remaster](../src/remaster/index.js) is built on the same idea. It's the whole of the original game, with a different
+`say`: a sentence about the snail comes out as something else, and every other one goes straight through. No rule was
+copied, so a correction to the original is a correction to both.
+
 ## Why the words are in another folder
 
 `content/` has the writing and `src/` has the logic. So a sentence can be corrected by somebody who doesn't
@@ -92,13 +96,14 @@ code is free to use, and the writing isn't.
 
 ## How it's tested
 
-| File                                       | What it asks                                                                      |
-| ------------------------------------------ | --------------------------------------------------------------------------------- |
-| [`engine.test.js`](../test/engine.test.js) | Do the parser and the rules work, with a tiny vocabulary of their own?            |
-| [`town.test.js`](../test/town.test.js)     | Can the game be won, by typing and by tapping? Can anything be done out of order? |
-| [`typing.test.js`](../test/typing.test.js) | Does every verb, on every noun, in every place, get a real answer?                |
+| File                                           | What it asks                                                                      |
+| ---------------------------------------------- | --------------------------------------------------------------------------------- |
+| [`engine.test.js`](../test/engine.test.js)     | Do the parser and the rules work, with a tiny vocabulary of their own?            |
+| [`town.test.js`](../test/town.test.js)         | Can the game be won, by typing and by tapping? Can anything be done out of order? |
+| [`typing.test.js`](../test/typing.test.js)     | Does every verb, on every noun, in every place, get a real answer?                |
+| [`remaster.test.js`](../test/remaster.test.js) | Is the HD Remaster the same game, apart from the snail?                           |
 
-The last one is worth copying. The mistakes in a text adventure hide in combinations that nobody thought of, and
+`typing.test.js` is worth copying. The mistakes in a text adventure hide in combinations that nobody thought of, and
 there are few enough combinations to try them all.
 
 ## Things to try

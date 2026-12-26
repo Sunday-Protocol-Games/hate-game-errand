@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games
+// Copyright 2027 Sunday Protocol Games
 // SPDX-License-Identifier: Apache-2.0
 
 const KEY = 'errand-in-median';
@@ -9,20 +9,24 @@ const VERSION = 1;
 // Storage can be switched off, full, or forbidden in a private window. The game is short, so then
 // it simply isn't kept.
 
-export function loadGame() {
+/** What was kept under `key`, or undefined: `state`, and whatever else was given to `save`. */
+export function load(key) {
   try {
-    const saved = JSON.parse(localStorage.getItem(KEY));
+    const saved = JSON.parse(localStorage.getItem(key));
     const isUsable = saved?.version === VERSION && saved.state?.flags && saved.state?.counts;
-    return isUsable ? saved.state : undefined;
+    return isUsable ? saved : undefined;
   } catch {
     return undefined;
   }
 }
 
-export function saveGame(state) {
+export function save(key, state, more = {}) {
   try {
-    localStorage.setItem(KEY, JSON.stringify({ version: VERSION, state }));
+    localStorage.setItem(key, JSON.stringify({ ...more, version: VERSION, state }));
   } catch {
     // See above.
   }
 }
+
+export const loadGame = () => load(KEY)?.state;
+export const saveGame = (state) => save(KEY, state);

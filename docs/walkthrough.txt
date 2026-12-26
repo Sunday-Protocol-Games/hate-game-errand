@@ -5,7 +5,7 @@
 
         COMPLETE WALKTHROUGH, 1,040 OUT OF 1,040, IN ONE TUESDAY
 
-        Game version 0.3.0       Guide version 1.1
+        Game version 0.4.0       Guide version 1.2
         Plays in a browser       Free
 
 ===============================================================================
@@ -321,17 +321,30 @@
        something has gone wrong.
 
     Q. The machine says things before the game starts. Do they matter?
-    A. In a terminal it does, and any key skips them. Nearly all of them are
-       hints. FRIDGE.SYS is telling you how many times.
+    A. They do. You see them when you play in a terminal, and any key skips
+       them. Nearly all of them are hints. FRIDGE.SYS is telling you how many
+       times.
 
     Q. What does the snail do?
     A. It's busy.
+
+    Q. Does this guide work for the HD Remaster?
+    A. Yes, all of it. The map, the clock, the points and the answers are the
+       same. The one difference is that the snail has been fixed, so in the
+       remaster LOOK AT SNAIL shows you the ticket. Your score isn't changed
+       by any of the sliders, by Photo Mode, or by Trent.
+
+    Q. Do the two games share a saved game?
+    A. No. Each keeps its own.
+
+    Q. In the HD Remaster, is there really no snail?
+    A. Finish it.
 
 -------------------------------------------------------------------------------
 13. LEGAL                                                                [LEGL]
 -------------------------------------------------------------------------------
 
-    Copyright 2026 Sunday Protocol Games. All rights reserved.
+    Copyright 2027 Sunday Protocol Games. All rights reserved.
 
     An Errand in Median is free, and is one of the games of the tabletop
     roleplaying game Humans & Tax Evasion. https://humansandtaxevasion.com

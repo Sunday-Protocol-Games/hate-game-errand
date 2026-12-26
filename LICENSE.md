@@ -1,10 +1,10 @@
 # License scope
 
-Copyright 2026 Sunday Protocol Games, the name under which David Singer publishes games
+Copyright 2027 Sunday Protocol Games, the name under which David Singer publishes games
 
 ## Code
 
-The software in `src/`, `tools/`, `test/` and `examples/`, the guide in `docs/`, `index.html`, `style.css`, and the
+The software in `src/`, `tools/`, `test/` and `examples/`, the guide in `docs/`, `index.html`, `style.css`, `hd/`, and the
 build files are licensed under the [Apache License 2.0](LICENSE-APACHE-2.0.txt).
 
 ## Not licensed

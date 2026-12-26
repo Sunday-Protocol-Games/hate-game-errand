@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games. All rights reserved: see LICENSE.md.
+// Copyright 2027 Sunday Protocol Games. All rights reserved: see LICENSE.md.
 
 // What the machine says before the game starts, on a screen that's old enough to have one. All of it is
 // invented, and nearly all of it is a hint, which nobody will notice until the second Tuesday.
