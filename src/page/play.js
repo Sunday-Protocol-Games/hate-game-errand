@@ -27,7 +27,7 @@ export function playOnPage(
   { isSaved, save, showPatience = formatPatience, afterTurn = () => [] },
 ) {
   // On the publisher's sites, the tests' copies included, these links stay on the same site.
-  if (location.hostname.endsWith('humansandtaxevasion.com')) {
+  if (`.${location.hostname}`.endsWith('.humansandtaxevasion.com')) {
     find('[data-home]').href = '/';
     find('[data-book]').href = '/book/';
   }
